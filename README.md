@@ -2,7 +2,7 @@
 <h3 align="center">Aspiring Data Analyst | Turning Raw Data into Business Decisions</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Data+Analyst+%7C+SQL+%2B+Python+%2B+Power+BI;Building+ETL+Pipelines+%26+Financial+Analytics;Turning+Data+Into+Decisions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Data+Analyst+%7C+SQL+%2B+Python+%2B+Power+BI+%2B+Excel;Building+ETL+Pipelines+%26+Financial+Analytics;Turning+Data+Into+Decisions" alt="Typing SVG" />
 </p>
 
 ---
